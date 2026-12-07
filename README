@@ -1,3 +1,11 @@
+## Migration notice
+
+This repository has moved to Codeberg.
+
+<https://codeberg.org/KBNLresearch/OAI_harvester_python>
+
+==
+
 OAI Harvester implemented in python3, 
 
 there might be some OAI specific implementation stuff in there.
